@@ -1,20 +1,23 @@
-# 👋 Hey, I'm Anuj Sahu!
-
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer+%F0%9F%9A%80;BCA+Student+%F0%9F%8E%93;Full+Stack+Developer+in+Progress+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8;Learning+%7C+Building+%7C+Improving+%F0%9F%94%A5" alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=38&duration=2000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&height=80&lines=ANUJ+SAHU+%F0%9F%9A%80;ASPIRING+DEVELOPER+%F0%9F%92%BB;CODE.+CREATE.+INNOVATE.+%E2%9C%A8" alt="Animated Name and Introduction" />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:00C9FF,50:0061FF,100:7B2FF7&text=WELCOME%20TO%20MY%20PROFILE&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:00F7FF,50:0061FF,100:8A2BE2&text=WELCOME%20TO%20MY%20DIGITAL%20WORLD&fontSize=30&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=00F7FF&strokeWidth=2" width="100%" />
 
-[![Followers](https://img.shields.io/github/followers/Anuj-1215?style=for-the-badge&logo=github&color=181717)](https://github.com/Anuj-1215?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=Anuj-1215&style=for-the-badge&color=00C9FF)](https://github.com/Anuj-1215)
-[![Stars](https://img.shields.io/github/stars/Anuj-1215?style=for-the-badge&logo=github&color=yellow)](https://github.com/Anuj-1215?tab=repositories)
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=8A2BE2&center=true&vCenter=true&width=750&height=55&lines=BCA+Student+%F0%9F%8E%93;Full+Stack+Development+Enthusiast+%F0%9F%92%BB;Future+Software+Engineer+%F0%9F%9A%80;Learning+%7C+Building+%7C+Improving+%F0%9F%94%A5" alt="Animated Developer Identity" />
+
+<br/>
+
+**⚡ Turning Ideas Into Code | Building Tomorrow's Technology**
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20DEVELOPMENT-00F7FF?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-8A2BE2?style=for-the-badge&labelColor=0D1117" />
 
 </div>
-
----
 
 ## 🚀 About Me
 
