@@ -1,25 +1,21 @@
-```html
+html
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=42&duration=1800&pause=900&color=00F7FF&center=true&vCenter=true&width=800&height=90&lines=ANUJ+SAHU+%F0%9F%9A%80;WELCOME+TO+MY+PROFILE+%E2%9C%A8;CODE.+CREATE.+INNOVATE." alt="Animated Anuj Sahu Name" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=42&duration=1800&pause=900&color=00F7FF&center=true&vCenter=true&width=850&height=90&lines=ANUJ+SAHU+%F0%9F%9A%80;ASPIRING+SOFTWARE+DEVELOPER;BCA+STUDENT+%F0%9F%8E%93;FULL+STACK+DEVELOPER+IN+PROGRESS;CODE.+CREATE.+INNOVATE." alt="Animated introduction"/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:050505,50:10102B,100:001F2F&text=THE%20DEVELOPER%20ZONE&fontSize=32&fontColor=00F7FF&fontAlignY=50&animation=fadeIn&stroke=00F7FF&strokeWidth=2" width="100%" alt="Dark neon banner"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=A970FF&center=true&vCenter=true&width=800&height=55&lines=BCA+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Full+Stack+Development+Enthusiast;Learning+%7C+Building+%7C+Improving+%F0%9F%94%A5" alt="Animated developer introduction"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:050505,50:10102B,100:001F2F&section=header&reversal=true" width="100%" alt="Dark neon animated banner"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20DEVELOPMENT-00F7FF?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-A970FF?style=for-the-badge&labelColor=080808"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=A970FF&center=true&vCenter=true&width=850&height=55&lines=Learning+New+Technologies+%F0%9F%93%9A;Building+Real+World+Projects+%F0%9F%9A%80;Solving+Problems+One+Step+At+A+Time+%F0%9F%A7%A0;Learning+%7C+Building+%7C+Improving" alt="Animated developer journey"/>
 
-<br/><br/>
+<br/>
 
-**⚡ Turning Ideas Into Code | Building The Future**
+<img src="https://img.shields.io/badge/STACK-C%20%7C%20C%2B%2B%20%7C%20JAVASCRIPT-00F7FF?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/EXPLORING-REACT%20%7C%20NODE.JS%20%7C%20MONGODB-A970FF?style=for-the-badge&labelColor=080808"/>
 
 </div>
-```
+
 
 ## 🚀 About Me
 
