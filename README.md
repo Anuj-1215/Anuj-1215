@@ -1,18 +1,23 @@
-html
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=42&duration=1800&pause=900&color=00F7FF&center=true&vCenter=true&width=850&height=90&lines=ANUJ+SAHU+%F0%9F%9A%80;ASPIRING+SOFTWARE+DEVELOPER;BCA+STUDENT+%F0%9F%8E%93;FULL+STACK+DEVELOPER+IN+PROGRESS;CODE.+CREATE.+INNOVATE." alt="Animated introduction"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:050505,50:10102B,100:001F2F&section=header&reversal=true" width="100%" alt="Dark neon animated banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:101B35,100:071D2B&height=190&section=header&text=ANUJ%20SAHU&fontSize=55&fontColor=00F7FF&fontAlignY=45&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=18&descColor=B9C7E8&descAlignY=72&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=A970FF&center=true&vCenter=true&width=850&height=55&lines=Learning+New+Technologies+%F0%9F%93%9A;Building+Real+World+Projects+%F0%9F%9A%80;Solving+Problems+One+Step+At+A+Time+%F0%9F%A7%A0;Learning+%7C+Building+%7C+Improving" alt="Animated developer journey"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=A970FF&center=true&vCenter=true&width=750&height=50&lines=BCA+STUDENT+%F0%9F%8E%93;FULL+STACK+DEVELOPMENT+ENTHUSIAST;TURNING+IDEAS+INTO+APPLICATIONS;LEARNING+%7C+BUILDING+%7C+IMPROVING" alt="Animated developer introduction"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STACK-C%20%7C%20C%2B%2B%20%7C%20JAVASCRIPT-00F7FF?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/EXPLORING-REACT%20%7C%20NODE.JS%20%7C%20MONGODB-A970FF?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/FOCUS-Software%20Development-00F7FF?style=flat-square&labelColor=0B1020"/>
+<img src="https://img.shields.io/badge/LEARNING-Full%20Stack%20Development-A970FF?style=flat-square&labelColor=0B1020"/>
+<img src="https://img.shields.io/badge/GOAL-Build%20Real%20World%20Projects-00F7FF?style=flat-square&labelColor=0B1020"/>
+
+<br/><br/>
+
+<a href="https://github.com/Anuj-1215">
+<img src="https://komarev.com/ghpvc/?username=Anuj-1215&style=for-the-badge&color=101B35&label=PROFILE+VIEWS" alt="Profile views"/>
+</a>
 
 </div>
 
