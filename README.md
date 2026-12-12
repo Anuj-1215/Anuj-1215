@@ -115,36 +115,12 @@ I enjoy learning new technologies, developing practical projects, solving progra
 
 ---
 
-## 🐍 Contribution Snake Animation
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AnujSahu/AnujSahu/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-</p>
-
-> To activate this animation, configure a GitHub Actions workflow to generate the snake SVG and publish it to the `output` branch.
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AnujSahu&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnujSahu&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
-</p>
-
----
 
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/AnujSahu">
+  <a href="https://github.com/Anuj-1215">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <!-- Add your LinkedIn URL here -->
