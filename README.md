@@ -1,23 +1,25 @@
+```html
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=38&duration=2000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&height=80&lines=ANUJ+SAHU+%F0%9F%9A%80;ASPIRING+DEVELOPER+%F0%9F%92%BB;CODE.+CREATE.+INNOVATE.+%E2%9C%A8" alt="Animated Name and Introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=42&duration=1800&pause=900&color=00F7FF&center=true&vCenter=true&width=800&height=90&lines=ANUJ+SAHU+%F0%9F%9A%80;WELCOME+TO+MY+PROFILE+%E2%9C%A8;CODE.+CREATE.+INNOVATE." alt="Animated Anuj Sahu Name" />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:00F7FF,50:0061FF,100:8A2BE2&text=WELCOME%20TO%20MY%20DIGITAL%20WORLD&fontSize=30&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=00F7FF&strokeWidth=2" width="100%" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=8A2BE2&center=true&vCenter=true&width=750&height=55&lines=BCA+Student+%F0%9F%8E%93;Full+Stack+Development+Enthusiast+%F0%9F%92%BB;Future+Software+Engineer+%F0%9F%9A%80;Learning+%7C+Building+%7C+Improving+%F0%9F%94%A5" alt="Animated Developer Identity" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:050505,50:10102B,100:001F2F&text=THE%20DEVELOPER%20ZONE&fontSize=32&fontColor=00F7FF&fontAlignY=50&animation=fadeIn&stroke=00F7FF&strokeWidth=2" width="100%" alt="Dark neon banner"/>
 
 <br/>
 
-**⚡ Turning Ideas Into Code | Building Tomorrow's Technology**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=A970FF&center=true&vCenter=true&width=800&height=55&lines=BCA+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Full+Stack+Development+Enthusiast;Learning+%7C+Building+%7C+Improving+%F0%9F%94%A5" alt="Animated developer introduction"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20DEVELOPMENT-00F7FF?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-8A2BE2?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20DEVELOPMENT-00F7FF?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-A970FF?style=for-the-badge&labelColor=080808"/>
+
+<br/><br/>
+
+**⚡ Turning Ideas Into Code | Building The Future**
 
 </div>
+```
 
 ## 🚀 About Me
 
